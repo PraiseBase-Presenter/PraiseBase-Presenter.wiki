@@ -22,7 +22,7 @@
 | EasyWorship | Windows | http://www.easyworship.com |
 | Foilpresenter | Windows, Mac OS, Linux | http://www.foilpresenter.de |
 | MediaShout  | Windows | http://www.mediashout.com |
-| Partout | | http://www.bibelpresenter.de |
+| Partout | Windows | http://www.bibelpresenter.de |
 | Powerpraise | Windows | http://www.powerpraise.ch |
 | PraiseBox  | Windows | http://www.praisebox.ch |
 | ProPresenter | Mac OS, Windows | http://www.renewedvision.com/propresenter.php |
