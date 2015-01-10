@@ -1,5 +1,4 @@
-Open source / Free software
----------------------------
+### Open source / Free software
 
 | Name | Operating System | Website |
 |------|------------------|---------|
@@ -15,8 +14,7 @@ Open source / Free software
 | OpenSong | Windows, Mac OS X, Linux | http://www.opensong.org |
 | e7impress | Windows | http://e7impress.sourceforge.net |
 
-Commercial software
--------------------
+### Commercial software
 
 | Name | Operating System | Website |
 |------|------------------|---------|
