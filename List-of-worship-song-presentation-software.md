@@ -18,14 +18,14 @@
 
 | Name | Operating System | Website |
 |------|------------------|---------|
-| BeamerExpress | | http://www.beamerexpress.de |
-| EasyWorship | | http://www.easyworship.com |
-| Foilpresenter | | http://www.foilpresenter.de |
-| MediaShout  | | http://www.mediashout.com |
+| BeamerExpress | Windows | http://www.beamerexpress.de |
+| EasyWorship | Windows | http://www.easyworship.com |
+| Foilpresenter | Windows, Mac OS, Linux | http://www.foilpresenter.de |
+| MediaShout  | Windows | http://www.mediashout.com |
 | Partout | | http://www.bibelpresenter.de |
-| Powerpraise | | http://www.powerpraise.ch |
-| PraiseBox  | | http://www.praisebox.com |
-| ProPresenter | | http://www.renewedvision.com/propresenter.php |
-| SongBeamer | | http://www.songbeamer.de |
-| Worshipdatenbank | | http://www.worshipdatenbank.de |
-| WorshipSystem  | | http://www.worshipsystem.com |
+| Powerpraise | Windows | http://www.powerpraise.ch |
+| PraiseBox  | Windows | http://www.praisebox.ch |
+| ProPresenter | Mac OS, Windows | http://www.renewedvision.com/propresenter.php |
+| SongBeamer | Windows | http://www.songbeamer.de |
+| Worshipdatenbank | Windows | http://www.worshipdatenbank.de |
+| WorshipSystem  | Windows | http://www.worshipsystem.com |
